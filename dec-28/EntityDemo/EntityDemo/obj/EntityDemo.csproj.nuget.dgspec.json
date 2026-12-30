@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Projects\\EntityDemo\\EntityDemo\\EntityDemo.csproj": {}
+    "E:\\angular_practice_3\\chubb-training\\dec-28\\EntityDemo\\EntityDemo\\EntityDemo.csproj": {}
   },
   "projects": {
-    "D:\\Projects\\EntityDemo\\EntityDemo\\EntityDemo.csproj": {
+    "E:\\angular_practice_3\\chubb-training\\dec-28\\EntityDemo\\EntityDemo\\EntityDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Projects\\EntityDemo\\EntityDemo\\EntityDemo.csproj",
+        "projectUniqueName": "E:\\angular_practice_3\\chubb-training\\dec-28\\EntityDemo\\EntityDemo\\EntityDemo.csproj",
         "projectName": "EntityDemo",
-        "projectPath": "D:\\Projects\\EntityDemo\\EntityDemo\\EntityDemo.csproj",
-        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "D:\\Projects\\EntityDemo\\EntityDemo\\obj\\",
+        "projectPath": "E:\\angular_practice_3\\chubb-training\\dec-28\\EntityDemo\\EntityDemo\\EntityDemo.csproj",
+        "packagesPath": "C:\\Users\\cheta\\.nuget\\packages\\",
+        "outputPath": "E:\\angular_practice_3\\chubb-training\\dec-28\\EntityDemo\\EntityDemo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\cheta\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

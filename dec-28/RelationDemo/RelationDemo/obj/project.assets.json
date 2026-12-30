@@ -3221,23 +3221,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Admin\\.nuget\\packages\\": {},
+    "C:\\Users\\cheta\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Projects\\RelationDemo\\RelationDemo\\RelationDemo.csproj",
+      "projectUniqueName": "E:\\angular_practice_3\\chubb-training\\dec-28\\RelationDemo\\RelationDemo\\RelationDemo.csproj",
       "projectName": "RelationDemo",
-      "projectPath": "D:\\Projects\\RelationDemo\\RelationDemo\\RelationDemo.csproj",
-      "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Projects\\RelationDemo\\RelationDemo\\obj\\",
+      "projectPath": "E:\\angular_practice_3\\chubb-training\\dec-28\\RelationDemo\\RelationDemo\\RelationDemo.csproj",
+      "packagesPath": "C:\\Users\\cheta\\.nuget\\packages\\",
+      "outputPath": "E:\\angular_practice_3\\chubb-training\\dec-28\\RelationDemo\\RelationDemo\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\cheta\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
